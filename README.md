@@ -9,6 +9,7 @@
 - 使用指南（全部 38 篇）：<https://getchuanmao.com/guide.html>
 - 帮助中心：<https://getchuanmao.com/help.html>
 - Telegram 频道：<https://t.me/chuanmaovpn>（新版本、线路状态、上外网小技巧）
+- 其他语言（Other languages）：[English](https://getchuanmao.com/en/) · [繁體中文](https://getchuanmao.com/zh-hant/) · [فارسی](https://getchuanmao.com/fa/) · [Русский](https://getchuanmao.com/ru/) · [Türkçe](https://getchuanmao.com/tr/) · [العربية](https://getchuanmao.com/ar/) · [Tiếng Việt](https://getchuanmao.com/vi/) · [မြန်မာ](https://getchuanmao.com/my/) · [اردو](https://getchuanmao.com/ur/) · [Español](https://getchuanmao.com/es/) · [Português](https://getchuanmao.com/pt/) · [Français](https://getchuanmao.com/fr/) · [Deutsch](https://getchuanmao.com/de/) · [日本語](https://getchuanmao.com/ja/) · [한국어](https://getchuanmao.com/ko/) · [Bahasa Indonesia](https://getchuanmao.com/id/) · [ไทย](https://getchuanmao.com/th/) · [Italiano](https://getchuanmao.com/it/) · [हिन्दी](https://getchuanmao.com/hi/)
 
 ---
 
