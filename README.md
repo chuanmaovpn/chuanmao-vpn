@@ -8,6 +8,7 @@
 - 下载：<https://getchuanmao.com/#download>
 - 使用指南（全部 38 篇）：<https://getchuanmao.com/guide.html>
 - 帮助中心：<https://getchuanmao.com/help.html>
+- Telegram 频道：<https://t.me/chuanmaovpn>（新版本、线路状态、上外网小技巧）
 
 ---
 
@@ -137,6 +138,7 @@
 ## 联系我们
 
 - 应用内：「联系客服」
+- Telegram 频道：<https://t.me/chuanmaovpn>
 - 邮箱：hello@getchuanmao.com
 
 © 2026 Lost Angel Technologies LLC
