@@ -8,7 +8,7 @@
 - 下载：<https://getchuanmao.com/#download>
 - 翻墙教程（安卓、iPhone、Windows 一步步来）：[翻墙教程.md](翻墙教程.md)
 - 同一份教程的网页版：<https://sites.google.com/view/chuanmaovpn>
-- 使用指南（全部 45 篇）：<https://getchuanmao.com/guide.html>
+- 使用指南（全部 48 篇）：<https://getchuanmao.com/guide.html>
 - 帮助中心：<https://getchuanmao.com/help.html>
 - Telegram 频道：<https://t.me/chuanmaovpn>（新版本、线路状态、上外网小技巧）
 - 其他语言（Other languages）：[English](https://getchuanmao.com/en/) · [繁體中文](https://getchuanmao.com/zh-hant/) · [فارسی](https://getchuanmao.com/fa/) · [Русский](https://getchuanmao.com/ru/) · [Türkçe](https://getchuanmao.com/tr/) · [العربية](https://getchuanmao.com/ar/) · [Tiếng Việt](https://getchuanmao.com/vi/) · [မြန်မာ](https://getchuanmao.com/my/) · [اردو](https://getchuanmao.com/ur/) · [Español](https://getchuanmao.com/es/) · [Português](https://getchuanmao.com/pt/) · [Français](https://getchuanmao.com/fr/) · [Deutsch](https://getchuanmao.com/de/) · [日本語](https://getchuanmao.com/ja/) · [한국어](https://getchuanmao.com/ko/) · [Bahasa Indonesia](https://getchuanmao.com/id/) · [ไทย](https://getchuanmao.com/th/) · [Italiano](https://getchuanmao.com/it/) · [हिन्दी](https://getchuanmao.com/hi/)
@@ -100,6 +100,9 @@
 - [Telegram 怎么设置成中文](https://getchuanmao.com/guide-telegram-chinese.html)
 - [推特（X）在国内怎么上、怎么注册](https://getchuanmao.com/guide-twitter-x.html)
 - [Discord 连不上、打不开怎么办](https://getchuanmao.com/guide-discord.html)
+- [Facebook 在国内怎么上、怎么注册](https://getchuanmao.com/guide-facebook.html)
+- [谷歌账号怎么注册？手机号验证不了怎么办](https://getchuanmao.com/guide-google-account.html)
+- [维基百科打不开怎么办](https://getchuanmao.com/guide-wikipedia.html)
 
 ### 隐私与安全
 
