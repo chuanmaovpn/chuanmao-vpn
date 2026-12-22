@@ -6,6 +6,7 @@
 
 - 官网：<https://getchuanmao.com>
 - 下载：<https://getchuanmao.com/#download>
+- 翻墙教程（安卓、iPhone、Windows 一步步来）：[翻墙教程.md](翻墙教程.md)
 - 使用指南（全部 38 篇）：<https://getchuanmao.com/guide.html>
 - 帮助中心：<https://getchuanmao.com/help.html>
 - Telegram 频道：<https://t.me/chuanmaovpn>（新版本、线路状态、上外网小技巧）
