@@ -8,7 +8,7 @@
 - 下载：<https://getchuanmao.com/#download>
 - 翻墙教程（安卓、iPhone、Windows 一步步来）：[翻墙教程.md](翻墙教程.md)
 - 同一份教程的网页版：<https://sites.google.com/view/chuanmaovpn>
-- 使用指南（全部 38 篇）：<https://getchuanmao.com/guide.html>
+- 使用指南（全部 45 篇）：<https://getchuanmao.com/guide.html>
 - 帮助中心：<https://getchuanmao.com/help.html>
 - Telegram 频道：<https://t.me/chuanmaovpn>（新版本、线路状态、上外网小技巧）
 - 其他语言（Other languages）：[English](https://getchuanmao.com/en/) · [繁體中文](https://getchuanmao.com/zh-hant/) · [فارسی](https://getchuanmao.com/fa/) · [Русский](https://getchuanmao.com/ru/) · [Türkçe](https://getchuanmao.com/tr/) · [العربية](https://getchuanmao.com/ar/) · [Tiếng Việt](https://getchuanmao.com/vi/) · [မြန်မာ](https://getchuanmao.com/my/) · [اردو](https://getchuanmao.com/ur/) · [Español](https://getchuanmao.com/es/) · [Português](https://getchuanmao.com/pt/) · [Français](https://getchuanmao.com/fr/) · [Deutsch](https://getchuanmao.com/de/) · [日本語](https://getchuanmao.com/ja/) · [한국어](https://getchuanmao.com/ko/) · [Bahasa Indonesia](https://getchuanmao.com/id/) · [ไทย](https://getchuanmao.com/th/) · [Italiano](https://getchuanmao.com/it/) · [हिन्दी](https://getchuanmao.com/hi/)
@@ -64,6 +64,9 @@
 - [好用的 VPN 怎么选？看这 7 点](https://getchuanmao.com/guide-choose-vpn.html)
 - [免费 VPN 能用吗？免费和付费有什么区别](https://getchuanmao.com/guide-free-vpn.html)
 - [梯子、翻墙软件在哪下载才安全？](https://getchuanmao.com/guide-download-safe.html)
+- [机场推荐、机场排行榜怎么看？](https://getchuanmao.com/guide-jichang-tuijian.html)
+- [机场 vgn 是什么意思？](https://getchuanmao.com/guide-jichang-vgn.html)
+- [外网加速器是什么？和游戏加速器有什么区别](https://getchuanmao.com/guide-waiwang-jiasuqi.html)
 
 ### 安装：手机、电脑怎么翻墙
 
@@ -94,6 +97,9 @@
 - [Telegram 一直「连接中」怎么办](https://getchuanmao.com/guide-telegram-connecting.html)
 - [Instagram、X 刷不出来怎么办](https://getchuanmao.com/guide-instagram-x.html)
 - [开着梯子用微信、支付宝，会不会出问题？](https://getchuanmao.com/guide-wechat-vpn.html)
+- [Telegram 怎么设置成中文](https://getchuanmao.com/guide-telegram-chinese.html)
+- [推特（X）在国内怎么上、怎么注册](https://getchuanmao.com/guide-twitter-x.html)
+- [Discord 连不上、打不开怎么办](https://getchuanmao.com/guide-discord.html)
 
 ### 隐私与安全
 
@@ -110,6 +116,7 @@
 - [到中国出差、旅行，怎么继续用谷歌和 WhatsApp](https://getchuanmao.com/guide-china-trip.html)
 - [在中国用国外手机卡漫游，还要 VPN 吗？](https://getchuanmao.com/guide-roaming.html)
 - [外贸和跨境办公，VPN 怎么选、怎么设置](https://getchuanmao.com/guide-foreign-trade.html)
+- [外贸加速器、跨境加速器怎么选？](https://getchuanmao.com/guide-waimao-jiasuqi.html)
 
 ---
 
