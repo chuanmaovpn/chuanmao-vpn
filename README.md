@@ -8,7 +8,7 @@
 - 下载：<https://getchuanmao.com/#download>
 - 翻墙教程（安卓、iPhone、Windows 一步步来）：[翻墙教程.md](翻墙教程.md)
 - 同一份教程的网页版：<https://sites.google.com/view/chuanmaovpn>
-- 使用指南（全部 48 篇）：<https://getchuanmao.com/guide.html>
+- 使用指南（全部 52 篇）：<https://getchuanmao.com/guide.html>
 - 帮助中心：<https://getchuanmao.com/help.html>
 - Telegram 频道：<https://t.me/chuanmaovpn>（新版本、线路状态、上外网小技巧）
 - 其他语言（Other languages）：[English](https://getchuanmao.com/en/) · [繁體中文](https://getchuanmao.com/zh-hant/) · [فارسی](https://getchuanmao.com/fa/) · [Русский](https://getchuanmao.com/ru/) · [Türkçe](https://getchuanmao.com/tr/) · [العربية](https://getchuanmao.com/ar/) · [Tiếng Việt](https://getchuanmao.com/vi/) · [မြန်မာ](https://getchuanmao.com/my/) · [اردو](https://getchuanmao.com/ur/) · [Español](https://getchuanmao.com/es/) · [Português](https://getchuanmao.com/pt/) · [Français](https://getchuanmao.com/fr/) · [Deutsch](https://getchuanmao.com/de/) · [日本語](https://getchuanmao.com/ja/) · [한국어](https://getchuanmao.com/ko/) · [Bahasa Indonesia](https://getchuanmao.com/id/) · [ไทย](https://getchuanmao.com/th/) · [Italiano](https://getchuanmao.com/it/) · [हिन्दी](https://getchuanmao.com/hi/)
@@ -67,6 +67,8 @@
 - [机场推荐、机场排行榜怎么看？](https://getchuanmao.com/guide-jichang-tuijian.html)
 - [机场 vgn 是什么意思？](https://getchuanmao.com/guide-jichang-vgn.html)
 - [外网加速器是什么？和游戏加速器有什么区别](https://getchuanmao.com/guide-waiwang-jiasuqi.html)
+- [VPN 多少钱一个月？价格怎么看才不吃亏](https://getchuanmao.com/guide-vpn-price.html)
+- [翻墙违法吗？规定怎么写的，公开报道里怎么罚的](https://getchuanmao.com/guide-fanqiang-weifa.html)
 
 ### 安装：手机、电脑怎么翻墙
 
@@ -103,6 +105,7 @@
 - [Facebook 在国内怎么上、怎么注册](https://getchuanmao.com/guide-facebook.html)
 - [谷歌账号怎么注册？手机号验证不了怎么办](https://getchuanmao.com/guide-google-account.html)
 - [维基百科打不开怎么办](https://getchuanmao.com/guide-wikipedia.html)
+- [Netflix 在国内怎么看？先弄清这几件事](https://getchuanmao.com/guide-netflix.html)
 
 ### 隐私与安全
 
@@ -111,6 +114,7 @@
 - [公共 Wi-Fi 安全吗？上网前先做这几件事](https://getchuanmao.com/guide-public-wifi.html)
 - [智能分流是什么？开着 VPN，国内 App 为什么不变慢](https://getchuanmao.com/guide-smart-routing.html)
 - [开着 VPN 耗电吗？费流量吗？](https://getchuanmao.com/guide-battery-data.html)
+- [住宅 IP 是什么？和机房 IP、独享 IP 有什么区别](https://getchuanmao.com/guide-residential-ip.html)
 
 ### 回国、出差、留学、外贸
 
