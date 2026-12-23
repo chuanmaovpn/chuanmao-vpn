@@ -10,6 +10,7 @@
 - 同一份教程的网页版：<https://sites.google.com/view/chuanmaovpn>
 - 使用指南（全部 52 篇）：<https://getchuanmao.com/guide.html>
 - 帮助中心：<https://getchuanmao.com/help.html>
+- 关于我们（谁在做、官方网站和账号、正版在哪下载）：<https://getchuanmao.com/about.html>
 - Telegram 频道：<https://t.me/chuanmaovpn>（新版本、线路状态、上外网小技巧）
 - 其他语言（Other languages）：[English](https://getchuanmao.com/en/) · [繁體中文](https://getchuanmao.com/zh-hant/) · [فارسی](https://getchuanmao.com/fa/) · [Русский](https://getchuanmao.com/ru/) · [Türkçe](https://getchuanmao.com/tr/) · [العربية](https://getchuanmao.com/ar/) · [Tiếng Việt](https://getchuanmao.com/vi/) · [မြန်မာ](https://getchuanmao.com/my/) · [اردو](https://getchuanmao.com/ur/) · [Español](https://getchuanmao.com/es/) · [Português](https://getchuanmao.com/pt/) · [Français](https://getchuanmao.com/fr/) · [Deutsch](https://getchuanmao.com/de/) · [日本語](https://getchuanmao.com/ja/) · [한국어](https://getchuanmao.com/ko/) · [Bahasa Indonesia](https://getchuanmao.com/id/) · [ไทย](https://getchuanmao.com/th/) · [Italiano](https://getchuanmao.com/it/) · [हिन्दी](https://getchuanmao.com/hi/)
 
@@ -149,6 +150,16 @@
 
 **部分网站提示无法找到？**
 可能已被「危险网站拦截」屏蔽：已知的钓鱼、诈骗及传播病毒的网站会被拦截。确认网站安全后，可在「我的 → 设置」中暂时关闭此功能。
+
+---
+
+## 更多说明
+
+- [梯子推荐怎么看？稳定好用的梯子，自己这样测](https://github.com/chuanmaovpn/tizi-tuijian)
+- [翻墙软件推荐怎么看？三类翻墙软件的区别和选法](https://github.com/chuanmaovpn/fanqiang-ruanjian)
+- [科学上网教程：安卓、iPhone、Windows 电脑各 4 步（新手版）](https://github.com/chuanmaovpn/kexue-shangwang)
+- [手机怎么翻墙？安卓、苹果手机上外网的流程和常见的坑](https://github.com/chuanmaovpn/shouji-fanqiang)
+- [魔法上网是什么意思？魔法、梯子、翻墙、科学上网、机场、节点，一次讲清](https://github.com/chuanmaovpn/mofa-shangwang)
 
 ---
 
