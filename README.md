@@ -8,7 +8,7 @@
 - 下载：<https://getchuanmao.com/#download>
 - 翻墙教程（安卓、iPhone、Windows 一步步来）：[翻墙教程.md](翻墙教程.md)
 - 同一份教程的网页版：<https://sites.google.com/view/chuanmaovpn>
-- 使用指南（全部 52 篇）：<https://getchuanmao.com/guide.html>
+- 使用指南（全部 55 篇）：<https://getchuanmao.com/guide.html>
 - 帮助中心：<https://getchuanmao.com/help.html>
 - 关于我们（谁在做、官方网站和账号、正版在哪下载）：<https://getchuanmao.com/about.html>
 - Telegram 频道：<https://t.me/chuanmaovpn>（新版本、线路状态、上外网小技巧）
@@ -64,6 +64,9 @@
 - [机场和 VPN 有什么区别？哪个好用](https://getchuanmao.com/guide-jichang.html)
 - [好用的 VPN 怎么选？看这 7 点](https://getchuanmao.com/guide-choose-vpn.html)
 - [免费 VPN 能用吗？免费和付费有什么区别](https://getchuanmao.com/guide-free-vpn.html)
+- [翻墙软件推荐怎么看？先分清这三类](https://getchuanmao.com/guide-fanqiang-ruanjian.html)
+- [梯子推荐怎么看？稳不稳，自己测这 5 步](https://getchuanmao.com/guide-tizi-tuijian.html)
+- [国内 VPN 推荐怎么看？能不能用看这 5 点](https://getchuanmao.com/guide-china-vpn.html)
 - [梯子、翻墙软件在哪下载才安全？](https://getchuanmao.com/guide-download-safe.html)
 - [机场推荐、机场排行榜怎么看？](https://getchuanmao.com/guide-jichang-tuijian.html)
 - [机场 vgn 是什么意思？](https://getchuanmao.com/guide-jichang-vgn.html)
