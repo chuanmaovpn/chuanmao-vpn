@@ -24,6 +24,8 @@
 2. 安装时提示「未知来源」，选择允许即可。
 3. 系统要求安卓 7.0 及以上；较旧的手机请下载官网的「老手机版」。
 
+安装包也放在本仓库的 [Releases](https://github.com/chuanmaovpn/chuanmao-vpn/releases) 页：同一个版本在两处是同一个文件。较旧的手机用的「老手机版」只在官网的下载区。
+
 详见：[安卓手机怎么安装 VPN](https://getchuanmao.com/guide-android.html?from=github-zh-readme)
 
 ### iPhone
@@ -45,6 +47,16 @@
 > 只从官网 getchuanmao.com 下载。网盘、群文件里的安装包和「破解版」可能被人改过，详见[梯子、翻墙软件在哪下载才安全](https://getchuanmao.com/guide-download-safe.html?from=github-zh-readme)。
 
 ---
+
+## 怎么确认下载到的是原文件
+
+每个版本的发布说明里写着安装包的大小和 SHA256。下载后在电脑上算一次，和发布说明里的一致，就是我们发布的原文件：
+
+- Windows：`certutil -hashfile 文件名.apk SHA256`
+- macOS：`shasum -a 256 文件名.apk`
+- Linux：`sha256sum 文件名.apk`
+
+安卓版装好以后，有新版本时 App 会提示更新，不用回到这里重新下载。
 
 ## 开始使用
 
