@@ -2,7 +2,7 @@
 
 **以隐私为先的网络连接。** 船锚让每一次连接都稳定、安全、私密：一键连接上外网，线路被封时自动切换；智能分流，微信、支付宝这些国内 App 用起来一样快。
 
-支持安卓、iPhone 与 Windows。新用户免费试用 7 天，不用绑卡；之后每天仍有 200 MB 免费流量。
+支持安卓、iPhone 与 Windows。新用户免费试用 7 天；之后每天仍有 200 MB 免费流量。
 
 - 官网：<https://getchuanmao.com>
 - 下载：<https://getchuanmao.com/#download>
