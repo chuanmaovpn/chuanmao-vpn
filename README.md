@@ -8,7 +8,7 @@
 - 下载：<https://getchuanmao.com/#download>
 - 翻墙教程（安卓、iPhone、Windows 一步步来）：[翻墙教程.md](翻墙教程.md)
 - 同一份教程的网页版：<https://sites.google.com/view/chuanmaovpn>
-- 使用指南（全部 67 篇）：<https://getchuanmao.com/guide.html>
+- 使用指南（全部 70 篇）：<https://getchuanmao.com/guide.html>
 - 帮助中心：<https://getchuanmao.com/help.html>
 - 关于我们（谁在做、官方网站和账号、正版在哪下载）：<https://getchuanmao.com/about.html>
 - Telegram 频道：<https://t.me/chuanmaovpn>（新版本、线路状态、上外网小技巧）
@@ -92,6 +92,8 @@
 - [魔法上网是什么意思？和梯子、VPN 是一回事吗](https://getchuanmao.com/guide-mofa-shangwang.html?from=github-zh-readme)
 - [节点、订阅链接是什么？不想折腾怎么办](https://getchuanmao.com/guide-jiedian-dingyue.html?from=github-zh-readme)
 - [新手怎么翻墙？第一次用梯子的完整步骤](https://getchuanmao.com/guide-xinshou.html?from=github-zh-readme)
+- [代理软件、代理工具是什么？和 VPN App 怎么选](https://getchuanmao.com/guide-daili-ruanjian.html?from=github-zh-readme)
+- [上外网用什么软件？外网软件分这几种](https://getchuanmao.com/guide-waiwang-ruanjian.html?from=github-zh-readme)
 
 ### 安装：手机、电脑怎么翻墙
 
@@ -107,6 +109,7 @@
 - [一个账号能几台设备同时用？](https://getchuanmao.com/guide-devices.html?from=github-zh-readme)
 - [华为、鸿蒙手机怎么装 VPN](https://getchuanmao.com/guide-huawei.html?from=github-zh-readme)
 - [安卓 VPN 推荐怎么看？安装包在哪下载才安全](https://getchuanmao.com/guide-android-vpn-tuijian.html?from=github-zh-readme)
+- [电脑 VPN 推荐怎么看？Windows 上看这几点](https://getchuanmao.com/guide-pc-vpn-tuijian.html?from=github-zh-readme)
 
 ### 连不上、很慢、老是断
 
