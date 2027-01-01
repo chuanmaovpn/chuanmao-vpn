@@ -8,7 +8,7 @@
 - 下载：<https://getchuanmao.com/#download>
 - 翻墙教程（安卓、iPhone、Windows 一步步来）：[翻墙教程.md](翻墙教程.md)
 - 同一份教程的网页版：<https://sites.google.com/view/chuanmaovpn>
-- 使用指南（全部 70 篇）：<https://getchuanmao.com/guide.html>
+- 使用指南（全部 73 篇）：<https://getchuanmao.com/guide.html>
 - 帮助中心：<https://getchuanmao.com/help.html>
 - 关于我们（谁在做、官方网站和账号、正版在哪下载）：<https://getchuanmao.com/about.html>
 - Telegram 频道：<https://t.me/chuanmaovpn>（新版本、线路状态、上外网小技巧）
@@ -118,6 +118,8 @@
 - [梯子老是被封、不稳定怎么办？](https://getchuanmao.com/guide-tizi-unstable.html?from=github-zh-readme)
 - [怎么知道 VPN 连上了？查一下 IP 就清楚](https://getchuanmao.com/guide-check-ip.html?from=github-zh-readme)
 - [用 VPN 看 YouTube 卡顿、一直转圈怎么办](https://getchuanmao.com/guide-video-buffering.html?from=github-zh-readme)
+- [VPN 连上了但打不开网页怎么办](https://getchuanmao.com/guide-connected-no-web.html?from=github-zh-readme)
+- [能同时开两个 VPN 吗？和公司 VPN 冲突怎么办](https://getchuanmao.com/guide-two-vpn.html?from=github-zh-readme)
 
 ### 谷歌、YouTube 和常用 App
 
@@ -136,6 +138,7 @@
 - [谷歌账号怎么注册？手机号验证不了怎么办](https://getchuanmao.com/guide-google-account.html?from=github-zh-readme)
 - [维基百科打不开怎么办](https://getchuanmao.com/guide-wikipedia.html?from=github-zh-readme)
 - [Netflix 在国内怎么看？先弄清这几件事](https://getchuanmao.com/guide-netflix.html?from=github-zh-readme)
+- [GitHub 打不开、git clone 很慢怎么办](https://getchuanmao.com/guide-github.html?from=github-zh-readme)
 
 ### 隐私与安全
 
