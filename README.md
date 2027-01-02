@@ -8,7 +8,7 @@
 - 下载：<https://getchuanmao.com/#download>
 - 翻墙教程（安卓、iPhone、Windows 一步步来）：[翻墙教程.md](翻墙教程.md)
 - 同一份教程的网页版：<https://sites.google.com/view/chuanmaovpn>
-- 使用指南（全部 73 篇）：<https://getchuanmao.com/guide.html>
+- 使用指南（全部 75 篇）：<https://getchuanmao.com/guide.html>
 - 帮助中心：<https://getchuanmao.com/help.html>
 - 关于我们（谁在做、官方网站和账号、正版在哪下载）：<https://getchuanmao.com/about.html>
 - Telegram 频道：<https://t.me/chuanmaovpn>（新版本、线路状态、上外网小技巧）
@@ -94,6 +94,7 @@
 - [新手怎么翻墙？第一次用梯子的完整步骤](https://getchuanmao.com/guide-xinshou.html?from=github-zh-readme)
 - [代理软件、代理工具是什么？和 VPN App 怎么选](https://getchuanmao.com/guide-daili-ruanjian.html?from=github-zh-readme)
 - [上外网用什么软件？外网软件分这几种](https://getchuanmao.com/guide-waiwang-ruanjian.html?from=github-zh-readme)
+- [DNS 污染是什么？改 DNS 能翻墙吗](https://getchuanmao.com/guide-dns.html?from=github-zh-readme)
 
 ### 安装：手机、电脑怎么翻墙
 
@@ -120,6 +121,7 @@
 - [用 VPN 看 YouTube 卡顿、一直转圈怎么办](https://getchuanmao.com/guide-video-buffering.html?from=github-zh-readme)
 - [VPN 连上了但打不开网页怎么办](https://getchuanmao.com/guide-connected-no-web.html?from=github-zh-readme)
 - [能同时开两个 VPN 吗？和公司 VPN 冲突怎么办](https://getchuanmao.com/guide-two-vpn.html?from=github-zh-readme)
+- [开了 VPN 网速变慢怎么办？先做 VPN 测速](https://getchuanmao.com/guide-slow-after-vpn.html?from=github-zh-readme)
 
 ### 谷歌、YouTube 和常用 App
 
